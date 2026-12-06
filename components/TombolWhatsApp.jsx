@@ -10,7 +10,7 @@ export default function TombolWhatsApp({ produk }) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex w-full items-center justify-center rounded-lg bg-utama px-5 py-3 font-semibold text-white hover:bg-utama-gelap sm:w-auto"
+      className="inline-flex w-full items-center justify-center rounded-full bg-utama px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-utama-gelap hover:shadow sm:w-auto"
     >
       Pesan via WhatsApp
     </a>

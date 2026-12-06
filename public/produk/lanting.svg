@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Foto produk: Lanting">
+  <rect width="600" height="600" fill="#fdecc8"/>
+  <circle cx="300" cy="255" r="155" fill="#9c4215" opacity="0.12"/>
+  <g fill="none" stroke="#9c4215" stroke-width="28" stroke-linecap="round">
+    <circle cx="255" cy="255" r="56"/>
+    <circle cx="345" cy="255" r="56"/>
+  </g>
+  <text x="300" y="485" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="52" font-weight="700" fill="#78310d">Lanting</text>
+  <text x="300" y="538" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="24" fill="#6e5a49">Jajanan tradisional renyah NusaBite</text>
+</svg>

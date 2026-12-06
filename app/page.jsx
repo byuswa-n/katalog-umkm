@@ -4,6 +4,26 @@ import { toko } from "@/lib/toko";
 
 export const dynamic = "force-dynamic";
 
+const BATAS_ETALASE = 6;
+const KATEGORI_DIKECUALIKAN = new Set(["kerajinan", "kain", "minuman", "bumbu"]);
+
+function saringProdukEtalase(daftar) {
+  const produkSesuai = daftar.filter((produk) => {
+    const kategori = (produk.kategori || "").trim().toLowerCase();
+    const deskripsi = (produk.deskripsi || "").trim();
+
+    if (KATEGORI_DIKECUALIKAN.has(kategori)) return false;
+    if (deskripsi.startsWith("Contoh untuk uji paginasi")) return false;
+    return true;
+  });
+
+  if (produkSesuai.length <= BATAS_ETALASE) {
+    return produkSesuai;
+  }
+
+  return produkSesuai.slice(-BATAS_ETALASE).reverse();
+}
+
 export default async function HalamanKatalog() {
   let daftarProduk = [];
   let pesanError = null;
@@ -18,7 +38,7 @@ export default async function HalamanKatalog() {
     if (error) {
       pesanError = error.message;
     } else {
-      daftarProduk = data || [];
+      daftarProduk = saringProdukEtalase(data || []);
     }
   } catch (err) {
     pesanError = err.message || "Gagal terhubung ke database.";

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Foto produk: Getuk Goreng">
+  <rect width="600" height="600" fill="#fdecc8"/>
+  <circle cx="300" cy="255" r="155" fill="#78310d" opacity="0.12"/>
+  <rect x="200" y="185" width="90" height="90" rx="18" fill="#9c4215" opacity="0.9"/>
+  <rect x="310" y="185" width="90" height="90" rx="18" fill="#7c4308" opacity="0.85"/>
+  <rect x="255" y="250" width="90" height="90" rx="18" fill="#78310d" opacity="0.92"/>
+  <text x="300" y="485" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="50" font-weight="700" fill="#78310d">Getuk Goreng</text>
+  <text x="300" y="538" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="24" fill="#6e5a49">Camilan manis gula kelapa NusaBite</text>
+</svg>

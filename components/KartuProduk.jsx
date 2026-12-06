@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { formatRupiah } from "@/lib/format";
+import { resolveFotoProduk } from "@/lib/foto";
 
 export default function KartuProduk({ produk }) {
+  const fotoUrl = resolveFotoProduk(produk);
+
   return (
     <Link
       href={`/produk/${produk.id}`}
@@ -9,7 +12,7 @@ export default function KartuProduk({ produk }) {
     >
       <div className="aspect-square w-full overflow-hidden bg-permukaan">
         <img
-          src={produk.foto_url}
+          src={fotoUrl}
           alt={produk.nama}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />

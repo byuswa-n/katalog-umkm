@@ -42,6 +42,7 @@ Gunakan komponen yang sudah ada sebelum membuat yang baru:
 | `Tombol` | Tombol dan tautan berbentuk pil (`rounded-full`) dengan bayangan halus (varian `utama`, `garis`, `bahaya`) |
 | `Input` | Kolom isian beserta label, termasuk textarea |
 | `KartuProduk` | Kartu di katalog dengan sudut membulat (`rounded-3xl`) dan *drop shadow* lembut |
+| `EtalaseKatalog` | Filter kategori, kotak pencarian, dan daftar kartu katalog |
 | `TabelProduk` | Daftar produk di halaman admin |
 | `FormProduk` | Form tambah dan ubah produk |
 | `NavAdmin` | Menu di halaman admin |

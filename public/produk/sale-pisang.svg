@@ -1,10 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Foto produk: Sale Pisang">
-  <rect width="600" height="600" fill="#f5ebdc"/>
-  <circle cx="300" cy="255" r="155" fill="#7c4308" opacity="0.14"/>
-  <g transform="translate(300 255) rotate(-18)">
-    <rect x="-110" y="-42" width="220" height="44" rx="22" fill="#9c4215" opacity="0.9"/>
-    <rect x="-95" y="14" width="210" height="44" rx="22" fill="#7c4308" opacity="0.85"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Sale Pisang NusaBite">
+  <defs>
+    <linearGradient id="bgSale" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf0e0"/>
+      <stop offset="100%" stop-color="#e8d0b0"/>
+    </linearGradient>
+    <radialGradient id="plateSale" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="70%" stop-color="#edd8bc"/>
+      <stop offset="100%" stop-color="#cbb08c"/>
+    </radialGradient>
+    <linearGradient id="saleStrip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df9741"/>
+      <stop offset="50%" stop-color="#b5641c"/>
+      <stop offset="100%" stop-color="#7f3d10"/>
+    </linearGradient>
+    <filter id="shSale" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#4a2b13" flood-opacity="0.22"/>
+    </filter>
+    <filter id="stripSh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#3b1d0a" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgSale)"/>
+  <circle cx="300" cy="295" r="200" fill="#fff9ef" opacity="0.55"/>
+  <!-- Ceramic serving plate -->
+  <g filter="url(#shSale)">
+    <ellipse cx="300" cy="326" rx="196" ry="122" fill="url(#plateSale)"/>
+    <ellipse cx="300" cy="320" rx="166" ry="96" fill="none" stroke="#d5bb9b" stroke-width="2.5"/>
   </g>
-  <text x="300" y="485" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="52" font-weight="700" fill="#78310d">Sale Pisang</text>
-  <text x="300" y="538" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="24" fill="#6e5a49">Manis legit alami khas NusaBite</text>
+  <!-- Banana leaf liner -->
+  <path d="M170 315 Q295 235 435 295 Q360 390 198 370 Z" fill="#6b7e42" opacity="0.9"/>
+  <!-- Stacked caramelized sale pisang strips -->
+  <g filter="url(#stripSh)">
+    <rect x="178" y="318" width="225" height="44" rx="22" transform="rotate(-10 290 340)" fill="url(#saleStrip)"/>
+    <rect x="195" y="290" width="225" height="44" rx="22" transform="rotate(8 307 312)" fill="url(#saleStrip)"/>
+    <rect x="172" y="268" width="220" height="42" rx="21" transform="rotate(-14 282 289)" fill="#c9792a"/>
+    <rect x="206" y="246" width="214" height="40" rx="20" transform="rotate(4 313 266)" fill="#de9442"/>
+    <path d="M228 260 L386 268" stroke="#ffe1b0" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+    <path d="M196 300 L358 268" stroke="#ffe1b0" stroke-width="3" stroke-linecap="round" opacity="0.48"/>
+  </g>
 </svg>

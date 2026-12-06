@@ -12,8 +12,8 @@ export default function Header() {
           <Link href="/#produk" className="transition-colors hover:text-utama">
             Katalog
           </Link>
-          <Link href="/#tentang" className="transition-colors hover:text-utama">
-            Cerita kami
+          <Link href="/tentang" className="transition-colors hover:text-utama">
+            Tentang
           </Link>
         </nav>
       </div>

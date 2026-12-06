@@ -1,9 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Foto produk: Getuk Goreng">
-  <rect width="600" height="600" fill="#fdecc8"/>
-  <circle cx="300" cy="255" r="155" fill="#78310d" opacity="0.12"/>
-  <rect x="200" y="185" width="90" height="90" rx="18" fill="#9c4215" opacity="0.9"/>
-  <rect x="310" y="185" width="90" height="90" rx="18" fill="#7c4308" opacity="0.85"/>
-  <rect x="255" y="250" width="90" height="90" rx="18" fill="#78310d" opacity="0.92"/>
-  <text x="300" y="485" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="50" font-weight="700" fill="#78310d">Getuk Goreng</text>
-  <text x="300" y="538" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="24" fill="#6e5a49">Camilan manis gula kelapa NusaBite</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Getuk Goreng Sokaraja NusaBite">
+  <defs>
+    <linearGradient id="bgGetuk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbf1e1"/>
+      <stop offset="100%" stop-color="#ebd5b6"/>
+    </linearGradient>
+    <radialGradient id="trayGetuk" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#e1bc85"/>
+      <stop offset="70%" stop-color="#c49154"/>
+      <stop offset="100%" stop-color="#9b6a34"/>
+    </radialGradient>
+    <linearGradient id="getukCube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b96d2b"/>
+      <stop offset="65%" stop-color="#8b4719"/>
+      <stop offset="100%" stop-color="#612c0c"/>
+    </linearGradient>
+    <filter id="shGetuk" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#4a2b13" flood-opacity="0.22"/>
+    </filter>
+    <filter id="cubeSh" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="2" dy="6" stdDeviation="5" flood-color="#361808" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgGetuk)"/>
+  <circle cx="300" cy="295" r="200" fill="#fff9ef" opacity="0.55"/>
+  <!-- Woven bamboo tray -->
+  <g filter="url(#shGetuk)">
+    <ellipse cx="300" cy="324" rx="194" ry="118" fill="url(#trayGetuk)"/>
+    <ellipse cx="300" cy="318" rx="170" ry="96" fill="none" stroke="#9e6d37" stroke-opacity="0.45" stroke-width="3"/>
+  </g>
+  <!-- Banana leaf liner -->
+  <path d="M168 314 Q295 236 432 292 Q365 390 198 372 Z" fill="#6b7e42" opacity="0.9"/>
+  <!-- Bite-sized palm sugar getuk goreng pieces -->
+  <g filter="url(#cubeSh)">
+    <rect x="195" y="274" width="84" height="74" rx="18" transform="rotate(-6 237 311)" fill="url(#getukCube)"/>
+    <rect x="292" y="264" width="86" height="74" rx="18" transform="rotate(7 335 301)" fill="url(#getukCube)"/>
+    <rect x="242" y="232" width="84" height="72" rx="18" transform="rotate(-2 284 268)" fill="#a85c22"/>
+    <rect x="246" y="308" width="86" height="74" rx="18" transform="rotate(4 289 345)" fill="#9c511b"/>
+    <rect x="336" y="306" width="82" height="72" rx="18" transform="rotate(-8 377 342)" fill="#854215"/>
+  </g>
+  <!-- Caramelized palm sugar sheen -->
+  <g fill="#f5cb92" opacity="0.45">
+    <ellipse cx="272" cy="252" rx="18" ry="6" transform="rotate(-12 272 252)"/>
+    <ellipse cx="280" cy="326" rx="18" ry="6" transform="rotate(-8 280 326)"/>
+  </g>
 </svg>

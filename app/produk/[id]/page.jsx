@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import TombolWhatsApp from "@/components/TombolWhatsApp";
 import { createServerClient } from "@/lib/supabase/server";
 import { formatRupiah } from "@/lib/format";
+import { resolveFotoProduk } from "@/lib/foto";
 
 export default async function HalamanDetailProduk({ params }) {
   const { id } = await params;
@@ -18,11 +19,13 @@ export default async function HalamanDetailProduk({ params }) {
     notFound();
   }
 
+  const fotoUrl = resolveFotoProduk(produk);
+
   return (
     <article className="grid gap-8 py-8 md:grid-cols-2 md:items-start md:py-12">
       <div className="overflow-hidden rounded-3xl border border-garis bg-permukaan shadow-[0_10px_30px_-12px_rgba(54,33,18,0.18)]">
         <img
-          src={produk.foto_url}
+          src={fotoUrl}
           alt={produk.nama}
           className="aspect-square w-full object-cover"
         />

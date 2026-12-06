@@ -1,4 +1,4 @@
-import KartuProduk from "@/components/KartuProduk";
+import EtalaseKatalog from "@/components/EtalaseKatalog";
 import Tombol from "@/components/Tombol";
 import { createServerClient } from "@/lib/supabase/server";
 import { toko } from "@/lib/toko";
@@ -79,8 +79,8 @@ export default async function HalamanKatalog() {
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Tombol href="#produk">Lihat jajanan</Tombol>
-              <Tombol href="#tentang" varian="garis">
-                Cerita kami
+              <Tombol href="/tentang" varian="garis">
+                Tentang &amp; kontak
               </Tombol>
             </div>
             <p className="mt-5 text-xs font-medium text-teks-lembut">{toko.jamBuka}</p>
@@ -129,11 +129,7 @@ export default async function HalamanKatalog() {
         ) : daftarProduk.length === 0 ? (
           <p className="text-teks-lembut">Belum ada produk</p>
         ) : (
-          <div className="grid grid-cols-2 gap-3.5 sm:gap-5 md:grid-cols-3">
-            {daftarProduk.map((produk) => (
-              <KartuProduk key={produk.id} produk={produk} />
-            ))}
-          </div>
+          <EtalaseKatalog daftarProduk={daftarProduk} />
         )}
       </section>
 
@@ -160,6 +156,11 @@ export default async function HalamanKatalog() {
             keluarga.
           </p>
           <p className="mt-3 text-xs font-medium text-teks-lembut">{toko.alamat}</p>
+          <div className="mt-5">
+            <Tombol href="/tentang" varian="garis">
+              Lihat profil &amp; kontak toko
+            </Tombol>
+          </div>
         </div>
         <div className="overflow-hidden rounded-2xl border border-garis bg-latar shadow-sm md:col-span-6">
           <img

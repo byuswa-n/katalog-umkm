@@ -8,6 +8,9 @@ export default function Header() {
         <Link href="/" className="text-lg font-extrabold tracking-tight text-utama">
           {toko.nama}
         </Link>
+        <span className="hidden text-xs font-medium text-teks-lembut sm:inline">
+          Lanting, sale pisang &amp; jajanan tradisional
+        </span>
       </div>
     </header>
   );

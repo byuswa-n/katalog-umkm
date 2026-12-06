@@ -1,19 +1,26 @@
-# Panduan Tampilan
+# Panduan Tampilan — NusaBite
 
-Ikuti panduan ini setiap kali membuat atau mengubah tampilan, supaya semua halaman terlihat konsisten. Untuk menyesuaikan dengan usahamu, ganti nilai warna di `app/globals.css` (bagian `@theme`) dan isi `lib/toko.js`.
+Ikuti panduan ini setiap kali membuat atau mengubah tampilan, supaya semua halaman terlihat konsisten. Tampilan NusaBite memakai palet warna hangat yang terinspirasi dari jajanan tradisional seperti lanting dan sale pisang. Untuk menyesuaikan warna, ubah token di `app/globals.css` (bagian `@theme`), dan untuk data usaha ubah `lib/toko.js`.
+
+## Identitas
+
+- **Nama usaha:** NusaBite
+- **Fokus produk:** Jajanan tradisional rumahan (seperti lanting, sale pisang, dan camilan Nusantara).
+- **Nuansa visual:** Hangat, bersih, dan menggugah selera dengan perpaduan krem gading, cokelat gula aren, terakota, dan aksen madu keemasan.
+- **Sumber data toko:** Nama toko, tagline, nomor WhatsApp, alamat dapur/pengiriman, dan jam buka dikelola terpusat di `lib/toko.js`.
 
 ## Warna
 
-| Token | Nilai awal | Dipakai untuk |
+| Token | Nilai | Dipakai untuk |
 | --- | --- | --- |
-| `latar` | `#ffffff` | Latar halaman dan kartu |
-| `permukaan` | `#f1f5f2` | Latar bagian sekunder, footer, kepala tabel |
-| `garis` | `#dde5e0` | Garis tepi dan pemisah |
-| `teks` | `#1b2420` | Teks utama |
-| `teks-lembut` | `#5b6a62` | Teks pendukung: kategori, keterangan |
-| `utama` | `#1f6b4f` | Tombol utama, tautan aktif, nama toko |
-| `utama-gelap` | `#154d39` | Tombol utama saat disorot |
-| `harga` / `harga-latar` | `#7a4e09` / `#fbefd8` | Label harga |
+| `latar` | `#fffbf5` | Latar halaman dan kartu (krem gading hangat) |
+| `permukaan` | `#f5ebdc` | Latar bagian sekunder, hero katalog, footer, kepala tabel |
+| `garis` | `#e4d5c1` | Garis tepi dan pemisah bernuansa pasir hangat |
+| `teks` | `#2c1e14` | Teks utama (cokelat gula aren gelap) |
+| `teks-lembut` | `#6e5a49` | Teks pendukung: kategori, keterangan |
+| `utama` | `#9c4215` | Tombol utama, tautan aktif, nama toko (terakota hangat) |
+| `utama-gelap` | `#78310d` | Tombol utama saat disorot |
+| `harga` / `harga-latar` | `#7c4308` / `#fdecc8` | Label harga dan lencana kategori hero |
 | `bahaya` | `#b42318` | Aksi hapus dan pesan error |
 
 Pakai sebagai kelas Tailwind, misalnya `bg-utama`, `text-teks-lembut`, `border-garis`. Jangan menulis kode warna langsung di kelas.

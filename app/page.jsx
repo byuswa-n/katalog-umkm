@@ -26,18 +26,28 @@ export default async function HalamanKatalog() {
 
   return (
     <>
-      <section className="py-10 sm:py-14">
-        <h1 className="max-w-2xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+      <section className="my-6 rounded-2xl border border-garis bg-permukaan px-6 py-8 sm:my-8 sm:px-10 sm:py-12">
+        <span className="inline-block rounded-full bg-harga-latar px-3 py-1 text-xs font-semibold text-harga">
+          Jajanan tradisional Nusantara
+        </span>
+        <h1 className="mt-4 max-w-2xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
           {toko.nama}
         </h1>
-        <p className="mt-3 max-w-xl text-lg text-teks-lembut">{toko.tagline}</p>
-        <p className="mt-4 text-sm text-teks-lembut">{toko.jamBuka}</p>
+        <p className="mt-3 max-w-prose text-base leading-relaxed text-teks-lembut sm:text-lg">
+          {toko.tagline}
+        </p>
+        <p className="mt-4 text-sm font-medium text-teks-lembut">{toko.jamBuka}</p>
       </section>
 
       <section aria-labelledby="judul-produk" className="flex flex-col gap-5">
-        <h2 id="judul-produk" className="text-xl font-bold">
-          Produk kami
-        </h2>
+        <div className="flex items-baseline justify-between gap-4">
+          <h2 id="judul-produk" className="text-xl font-bold">
+            Produk kami
+          </h2>
+          {daftarProduk.length > 0 && (
+            <p className="text-sm text-teks-lembut">{daftarProduk.length} pilihan</p>
+          )}
+        </div>
 
         {pesanError ? (
           <div className="rounded-lg border border-garis bg-permukaan p-4 text-sm text-bahaya">
